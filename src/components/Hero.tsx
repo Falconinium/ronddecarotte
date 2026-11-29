@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "motion/react";
-import { holidayNotice, bookingHref, external, hours, info } from "@/lib/content";
+import { bookingHref, external, hours, info } from "@/lib/content";
+import HolidayNotice from "./HolidayNotice";
 import { InlinePhoto } from "./ImagePanel";
 import { ease } from "./Reveal";
 
@@ -21,6 +22,9 @@ export default function Hero() {
       <InlinePhoto panel="hero" className="aspect-[16/10]!" />
 
       <div>
+        <motion.div {...fade(0.05)} className="mb-8">
+          <HolidayNotice />
+        </motion.div>
         <motion.p {...fade(0.1)} className="mb-5 text-xs tracking-[0.25em] text-clay uppercase">
           {info.tagline}
         </motion.p>
@@ -93,9 +97,6 @@ export default function Hero() {
           </li>
         ))}
       </motion.ul>
-      <motion.p {...fade(1)} className="-mt-4 text-xs text-clay lg:-mt-5">
-        {holidayNotice}.
-      </motion.p>
     </section>
   );
 }

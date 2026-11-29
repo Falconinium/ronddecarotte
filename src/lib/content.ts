@@ -40,8 +40,13 @@ export const hours: Day[] = [
   { day: "Dimanche", short: "Dim.", hours: "9h – 18h", note: "Brunch uniquement" },
 ];
 
-// Horaires exceptionnels des fêtes, affichés sous les horaires.
-export const holidayNotice = "Fermé le 25 décembre · Ouvert le 31 décembre au dîner";
+// Horaires exceptionnels des fêtes, mis en avant sur le site (encadré orange).
+export const holidayTitle = "Fêtes de fin d'année";
+export const holidayDates = [
+  { date: "25 décembre", status: "Fermé" },
+  { date: "31 décembre", status: "Ouvert au dîner" },
+];
+export const holidayNotice = holidayDates.map((d) => `${d.date} : ${d.status.toLowerCase()}`).join(" · ");
 
 export const services = [
   { label: "Brunch & déjeuner", time: "9h – 14h" },
