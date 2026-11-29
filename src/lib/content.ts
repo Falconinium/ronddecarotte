@@ -46,6 +46,7 @@ export const holidayNotice = "Fermé le 25 décembre · Ouvert le 31 décembre a
 export const services = [
   { label: "Brunch & déjeuner", time: "9h – 14h" },
   { label: "Coffee shop", time: "9h – 18h" },
+  { label: "Goûter", time: "À partir de 14h" },
   { label: "Dîner", time: "Ven. & sam. soir" },
 ];
 
@@ -77,7 +78,7 @@ export const cartes: Carte[] = [
   },
   {
     id: "apres-midi",
-    label: "Carte de l'après-midi",
+    label: "Carte de l'après-midi et du goûter",
     when: "À partir de 14h",
     pdf: "https://drive.google.com/file/d/1mqLGu-T1_-Bcv_noQK6X7kMgIYZP0UWC/view",
   },

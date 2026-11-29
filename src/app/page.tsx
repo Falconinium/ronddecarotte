@@ -44,7 +44,7 @@ export default function Home() {
               ouverte et les étagères de la cave.
             </p>
             <p>
-              On y vient pour un brunch qui s&apos;étire, un déjeuner de saison, un café l&apos;après-midi
+              On y vient pour un brunch qui s&apos;étire, un déjeuner de saison, un goûter l&apos;après-midi
               ou une bonne bouteille.
             </p>
           </Reveal>
@@ -107,7 +107,7 @@ export default function Home() {
           <Reveal delay={0.2} className="mt-8 max-w-lg text-lg leading-relaxed text-bark">
             <p>
               De 9h à 18h, la maison fait aussi coffee shop : cafés de spécialité, pâtisseries maison et,
-              l&apos;après-midi, une carte réduite, sur place ou à emporter.
+              l&apos;après-midi, place au goûter avec une carte dédiée, sur place ou à emporter.
             </p>
           </Reveal>
           <Reveal delay={0.3}>
