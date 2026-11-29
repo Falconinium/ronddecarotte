@@ -40,6 +40,9 @@ export const hours: Day[] = [
   { day: "Dimanche", short: "Dim.", hours: "9h – 18h", note: "Brunch uniquement" },
 ];
 
+// Horaires exceptionnels des fêtes, affichés sous les horaires.
+export const holidayNotice = "Fermé le 25 décembre · Ouvert le 31 décembre au dîner";
+
 export const services = [
   { label: "Brunch & déjeuner", time: "9h – 14h" },
   { label: "Coffee shop", time: "9h – 18h" },
