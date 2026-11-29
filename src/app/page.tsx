@@ -4,6 +4,7 @@ import { ConsentLink } from "@/components/CookieConsent";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Image from "next/image";
+import HolidayNotice from "@/components/HolidayNotice";
 import ImagePanel, { InlinePhoto } from "@/components/ImagePanel";
 import Reveal, { SplitTitle } from "@/components/Reveal";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -14,7 +15,6 @@ import {
   external,
   hours,
   info,
-  holidayNotice,
   services,
 } from "@/lib/content";
 
@@ -170,6 +170,9 @@ export default function Home() {
           <Reveal delay={0.15} className="mt-8 max-w-lg text-lg leading-relaxed text-bark">
             <p>Réservez votre table en ligne en quelques clics, ou appelez-nous directement.</p>
           </Reveal>
+          <Reveal delay={0.18}>
+            <HolidayNotice className="mt-8 max-w-lg" />
+          </Reveal>
           <Reveal delay={0.2}>
             <dl className="mt-8 max-w-lg divide-y divide-olive/10 border-y border-olive/10">
               {[
@@ -177,7 +180,6 @@ export default function Home() {
                 { k: "Brunch uniquement", v: "Dimanche · 9h – 14h" },
                 { k: "Dîner", v: "Vendredi & samedi soir" },
                 { k: "Fermé", v: "Mardi & mercredi" },
-                { k: "Fêtes de fin d'année", v: "Fermé le 25 décembre · Ouvert le 31 décembre au dîner" },
               ].map((r) => (
                 <div key={r.k} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:justify-between sm:gap-6">
                   <dt className="font-medium">{r.k}</dt>
@@ -224,8 +226,8 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-xs text-clay">{holidayNotice}.</p>
-              <p className="mt-1 text-xs text-bark/60">Horaires susceptibles de varier selon la saison.</p>
+              <HolidayNotice compact className="mt-5" />
+              <p className="mt-3 text-xs text-bark/60">Horaires susceptibles de varier selon la saison.</p>
             </Reveal>
             <Reveal delay={0.1}>
               <h3 className="font-serif text-3xl">Nous trouver</h3>
