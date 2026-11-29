@@ -14,6 +14,7 @@ import {
   external,
   hours,
   info,
+  holidayNotice,
   services,
 } from "@/lib/content";
 
@@ -43,7 +44,7 @@ export default function Home() {
               ouverte et les étagères de la cave.
             </p>
             <p>
-              On y vient pour un brunch qui s&apos;étire, un déjeuner de saison, un café l&apos;après-midi
+              On y vient pour un brunch qui s&apos;étire, un déjeuner de saison, un goûter l&apos;après-midi
               ou une bonne bouteille.
             </p>
           </Reveal>
@@ -106,7 +107,7 @@ export default function Home() {
           <Reveal delay={0.2} className="mt-8 max-w-lg text-lg leading-relaxed text-bark">
             <p>
               De 9h à 18h, la maison fait aussi coffee shop : cafés de spécialité, pâtisseries maison et,
-              l&apos;après-midi, une carte réduite, sur place ou à emporter.
+              l&apos;après-midi, place au goûter avec une carte dédiée, sur place ou à emporter.
             </p>
           </Reveal>
           <Reveal delay={0.3}>
@@ -176,6 +177,7 @@ export default function Home() {
                 { k: "Brunch uniquement", v: "Dimanche · 9h – 14h" },
                 { k: "Dîner", v: "Vendredi & samedi soir" },
                 { k: "Fermé", v: "Mardi & mercredi" },
+                { k: "Fêtes de fin d'année", v: "Fermé le 25 décembre · Ouvert le 31 décembre au dîner" },
               ].map((r) => (
                 <div key={r.k} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:justify-between sm:gap-6">
                   <dt className="font-medium">{r.k}</dt>
@@ -222,7 +224,8 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-xs text-bark/60">Horaires susceptibles de varier selon la saison.</p>
+              <p className="mt-4 text-xs text-clay">{holidayNotice}.</p>
+              <p className="mt-1 text-xs text-bark/60">Horaires susceptibles de varier selon la saison.</p>
             </Reveal>
             <Reveal delay={0.1}>
               <h3 className="font-serif text-3xl">Nous trouver</h3>
