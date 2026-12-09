@@ -67,6 +67,16 @@ export default function MentionsLegales() {
           </p>
         </Section>
 
+        <Section title="Conception et réalisation">
+          <p>
+            Site conçu et réalisé par <strong>Quentin Brisepierre</strong> —{" "}
+            <a href="https://quentinbrisepierre.fr/" target="_blank" rel="noreferrer">
+              quentinbrisepierre.fr
+            </a>
+            .
+          </p>
+        </Section>
+
         <Section title="Hébergement">
           <p>
             Le site est hébergé par <strong>Vercel Inc.</strong>, 440 N Barranca Ave #4133, Covina, CA 91723,

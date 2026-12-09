@@ -268,6 +268,17 @@ export default function Home() {
               </a>
             </div>
           </div>
+          <p className="mt-4">
+            Site réalisé par{" "}
+            <a
+              href="https://quentinbrisepierre.fr/"
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-olive"
+            >
+              Quentin Brisepierre
+            </a>
+          </p>
         </footer>
       </main>
     </>
