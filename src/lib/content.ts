@@ -44,7 +44,7 @@ export const hours: Day[] = [
 export const holidayTitle = "Fêtes de fin d'année";
 export const holidayDates = [
   { date: "25 décembre", status: "Fermé" },
-  { date: "31 décembre", status: "Ouvert au dîner" },
+  { date: "31 décembre", status: "Ouvert midi et soir" },
 ];
 export const holidayNotice = holidayDates.map((d) => `${d.date} : ${d.status.toLowerCase()}`).join(" · ");
 
