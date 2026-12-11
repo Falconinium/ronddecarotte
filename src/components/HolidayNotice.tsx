@@ -23,7 +23,7 @@ export default function HolidayNotice({ className = "", compact = false }: { cla
         <a
           href={holidayMenu.pdf}
           {...external(holidayMenu.pdf)}
-          className={`inline-block underline underline-offset-4 hover:opacity-80 ${compact ? "mt-2 text-xs" : "mt-3 text-sm"}`}
+          className={`inline-flex items-center gap-2 rounded-full bg-cream font-medium text-carrot transition-colors hover:bg-olive hover:text-cream ${compact ? "mt-3 px-4 py-2 text-xs" : "mt-4 px-6 py-3 text-sm"}`}
         >
           Voir la {holidayMenu.label.charAt(0).toLowerCase() + holidayMenu.label.slice(1)} ↗
         </a>
