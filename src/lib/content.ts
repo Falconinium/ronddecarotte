@@ -70,6 +70,12 @@ export type Carte = { id: string; label: string; when: string; pdf: string };
 // Liens vers les cartes en PDF (Google Drive).
 export const cartes: Carte[] = [
   {
+    id: "fetes",
+    label: "Carte des fêtes à emporter",
+    when: "Fêtes de fin d'année · À emporter",
+    pdf: "https://drive.google.com/file/d/1wi_ERIOXKJWr7d59aZCFlfx1mjAMGpPp/view",
+  },
+  {
     id: "brunch",
     label: "Brunch",
     when: "9h – 14h · Le dimanche, brunch uniquement",
