@@ -1,4 +1,6 @@
-import { holidayDates, holidayTitle } from "@/lib/content";
+import { cartes, external, holidayDates, holidayTitle } from "@/lib/content";
+
+const holidayMenu = cartes.find((c) => c.id === "fetes");
 
 // Encadré mis en avant pour les horaires exceptionnels des fêtes.
 export default function HolidayNotice({ className = "", compact = false }: { className?: string; compact?: boolean }) {
@@ -17,6 +19,15 @@ export default function HolidayNotice({ className = "", compact = false }: { cla
           </li>
         ))}
       </ul>
+      {holidayMenu && (
+        <a
+          href={holidayMenu.pdf}
+          {...external(holidayMenu.pdf)}
+          className={`inline-block underline underline-offset-4 hover:opacity-80 ${compact ? "mt-2 text-xs" : "mt-3 text-sm"}`}
+        >
+          Voir la {holidayMenu.label.charAt(0).toLowerCase() + holidayMenu.label.slice(1)} ↗
+        </a>
+      )}
     </aside>
   );
 }

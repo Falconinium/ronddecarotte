@@ -44,7 +44,7 @@ export const hours: Day[] = [
 export const holidayTitle = "Fêtes de fin d'année";
 export const holidayDates = [
   { date: "25 décembre", status: "Fermé" },
-  { date: "31 décembre", status: "Ouvert au dîner" },
+  { date: "31 décembre", status: "Ouvert midi et soir" },
 ];
 export const holidayNotice = holidayDates.map((d) => `${d.date} : ${d.status.toLowerCase()}`).join(" · ");
 
@@ -69,6 +69,12 @@ export type Carte = { id: string; label: string; when: string; pdf: string };
 
 // Liens vers les cartes en PDF (Google Drive).
 export const cartes: Carte[] = [
+  {
+    id: "fetes",
+    label: "Carte des fêtes à emporter",
+    when: "Fêtes de fin d'année · À emporter",
+    pdf: "https://drive.google.com/file/d/1wi_ERIOXKJWr7d59aZCFlfx1mjAMGpPp/view",
+  },
   {
     id: "brunch",
     label: "Brunch",
