@@ -43,7 +43,6 @@ export const hours: Day[] = [
 // Horaires exceptionnels des fêtes, mis en avant sur le site (encadré orange).
 export const holidayTitle = "Fêtes de fin d'année";
 export const holidayDates = [
-  { date: "25 décembre", status: "Fermé" },
   { date: "31 décembre", status: "Ouvert midi et soir" },
 ];
 export const holidayNotice = holidayDates.map((d) => `${d.date} : ${d.status.toLowerCase()}`).join(" · ");
