@@ -4,7 +4,6 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { bookingHref, external, hours, info } from "@/lib/content";
-import HolidayNotice from "./HolidayNotice";
 import { ease } from "./Reveal";
 import { setScrollLocked } from "./SmoothScroll";
 
@@ -153,7 +152,6 @@ export default function Header() {
                       </li>
                     ))}
                   </ul>
-                  <HolidayNotice compact className="mt-4" />
                 </div>
               </motion.div>
 

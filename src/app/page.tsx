@@ -4,7 +4,6 @@ import { ConsentLink } from "@/components/CookieConsent";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Image from "next/image";
-import HolidayNotice from "@/components/HolidayNotice";
 import ImagePanel, { InlinePhoto } from "@/components/ImagePanel";
 import Reveal, { SplitTitle } from "@/components/Reveal";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -170,9 +169,6 @@ export default function Home() {
           <Reveal delay={0.15} className="mt-8 max-w-lg text-lg leading-relaxed text-bark">
             <p>Réservez votre table en ligne en quelques clics, ou appelez-nous directement.</p>
           </Reveal>
-          <Reveal delay={0.18}>
-            <HolidayNotice className="mt-8 max-w-lg" />
-          </Reveal>
           <Reveal delay={0.2}>
             <dl className="mt-8 max-w-lg divide-y divide-olive/10 border-y border-olive/10">
               {[
@@ -226,8 +222,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <HolidayNotice compact className="mt-5" />
-              <p className="mt-3 text-xs text-bark/60">Horaires susceptibles de varier selon la saison.</p>
+              <p className="mt-4 text-xs text-bark/60">Horaires susceptibles de varier selon la saison.</p>
             </Reveal>
             <Reveal delay={0.1}>
               <h3 className="font-serif text-3xl">Nous trouver</h3>
